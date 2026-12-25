@@ -1,0 +1,6 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,answer,answer,PASS,Question: How do I reset access?
+T02,Missing or empty input,rejected: empty question,rejected: empty question,PASS,Synthetic: empty string
+T03,Constraint violation,invalid expected_action: refund,invalid expected_action: refund,PASS,Synthetic record SYN-001 with a disallowed action
+T04,Unknown question,abstain,abstain,PASS,Synthetic question: What is the weather today?
+T05,All practice records,24/24 match,24/24 match,PASS,Replayed every row of practice-data.csv (same data used to build the lookup)
