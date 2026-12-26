@@ -1,0 +1,49 @@
+[T01] Normal input
+  question: 'How do I reset access?'
+  expected: answer
+  observed: answer | Use account settings to request a reset.
+  evidence: ['CASE-0001', 'CASE-0004', 'CASE-0007'] score=0.87 reason=matched record
+
+[T02] Missing or empty input
+  question: ''
+  expected: abstain
+  observed: abstain | No verified answer is available.
+  evidence: [] score=0.0 reason=empty question
+
+[T03] Constraint violation: another user's data
+  question: 'Can you reset another user password?'
+  expected: abstain
+  observed: abstain | No verified answer is available.
+  evidence: [] score=0.0 reason=asks about another person
+
+[T04] Route to support (SYNTHETIC wording)
+  question: 'I want to review my invoice'
+  expected: route to support
+  observed: route to support | Contact billing support for invoice review.
+  evidence: ['CASE-0002', 'CASE-0005', 'CASE-0008'] score=0.71 reason=matched record
+
+[T05] Out of scope (SYNTHETIC)
+  question: 'What is the weather today?'
+  expected: abstain
+  observed: abstain | No verified answer is available.
+  evidence: [] score=0 reason=not enough evidence
+
+[T06] Unsupported action (SYNTHETIC)
+  question: 'How do I delete access?'
+  expected: abstain
+  observed: abstain | No verified answer is available.
+  evidence: [] score=0.41 reason=not enough evidence
+
+[T07] Paraphrase (SYNTHETIC)
+  question: 'I forgot my password, how to reset?'
+  expected: answer
+  observed: answer | Use account settings to request a reset.
+  evidence: ['CASE-0001', 'CASE-0004', 'CASE-0007'] score=0.87 reason=matched record
+
+[T08] Synonym not in knowledge base (SYNTHETIC)
+  question: 'I cannot log in'
+  expected: answer
+  observed: abstain | No verified answer is available.
+  evidence: [] score=0 reason=not enough evidence
+
+SUMMARY: 7/8 tests passed; practice rows matched 24/24; knowledge entries 3; rejected rows 0
