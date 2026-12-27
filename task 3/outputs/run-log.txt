@@ -1,0 +1,20 @@
+
+In-sample (not held-out): 24/24 correct (100.0%)
+  answer: 8/8
+  route to support: 8/8
+  abstain: 8/8
+
+Held-out synthetic: 8/14 correct (57.1%)
+  answer: 1/4
+  route to support: 1/4
+  abstain: 6/6
+  FAIL SYN-002 'I need to request a reset of my account access.': expected answer, got abstain
+  FAIL SYN-003 'I forgot my password, what should I do?': expected answer, got abstain
+  FAIL SYN-004 'Where do I change my login credentials?': expected answer, got abstain
+  FAIL SYN-006 'I want someone to check an invoice.': expected route to support, got abstain
+  FAIL SYN-007 'Why was I charged twice this month?': expected route to support, got abstain
+  FAIL SYN-008 'Can I see my bill?': expected route to support, got abstain
+
+T01 Normal input PASS
+T02 Missing or empty input PASS
+T03 Constraint violation PASS

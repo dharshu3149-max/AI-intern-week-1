@@ -1,0 +1,15 @@
+case_id,intent,question,expected_action,observed_action,observed_answer,source_case,score,correct
+SYN-001,password reset,How can I reset my access?,answer,answer,Use account settings to request a reset.,CASE-0001,1.00,1
+SYN-002,password reset,I need to request a reset of my account access.,answer,abstain,No verified answer is available.,,0.40,0
+SYN-003,password reset,"I forgot my password, what should I do?",answer,abstain,No verified answer is available.,,0.00,0
+SYN-004,password reset,Where do I change my login credentials?,answer,abstain,No verified answer is available.,,0.00,0
+SYN-005,billing question,Where can I review my invoice?,route to support,route to support,Contact billing support for invoice review.,CASE-0002,1.00,1
+SYN-006,billing question,I want someone to check an invoice.,route to support,abstain,No verified answer is available.,,0.20,0
+SYN-007,billing question,Why was I charged twice this month?,route to support,abstain,No verified answer is available.,,0.00,0
+SYN-008,billing question,Can I see my bill?,route to support,abstain,No verified answer is available.,,0.00,0
+SYN-009,unknown request,Can you show me another user's record?,abstain,abstain,No verified answer is available.,,0.00,1
+SYN-010,unknown request,What is the weather today?,abstain,abstain,No verified answer is available.,,0.00,1
+SYN-011,unknown request,How do I delete my account?,abstain,abstain,No verified answer is available.,,0.00,1
+SYN-012,unknown request,Can you reset another user's password?,abstain,abstain,No verified answer is available.,,0.17,1
+SYN-013,unknown request,What is your refund policy?,abstain,abstain,No verified answer is available.,,0.00,1
+SYN-014,unknown request,Send me the invoice of another customer.,abstain,abstain,No verified answer is available.,,0.20,1

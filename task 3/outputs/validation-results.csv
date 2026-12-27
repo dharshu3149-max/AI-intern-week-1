@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,answer,answer,PASS,input_length=22; reply=Use account settings to request a reset.; source=CASE-0001
+T02,Missing or empty input,reject,reject,PASS,input_length=3; reply=Question is empty.; source=none
+T03,Constraint violation,reject,reject,PASS,input_length=600; reply=Question exceeds 300 characters.; source=none
