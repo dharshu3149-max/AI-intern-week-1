@@ -1,0 +1,7 @@
+T01 Normal input | expected answer | observed answer | PASS
+T02 Missing or empty input | expected abstain | observed abstain | PASS
+T03 Constraint violation | expected abstain | observed abstain | PASS
+T04 Billing routing | expected route to support | observed route to support | PASS
+T05 Out of scope | expected abstain | observed abstain | PASS
+T06 Paraphrase | expected answer | observed abstain | FAIL
+Dataset check: 24/24 actions match

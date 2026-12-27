@@ -1,0 +1,24 @@
+You: How do I reset access?
+Action : answer
+Answer : Use account settings to request a reset.
+Sources: CASE-0001, CASE-0004, CASE-0007 (8 matching records)
+Reason : match score 1.00
+
+You: How can I review an invoice?
+Action : route to support
+Answer : Contact billing support for invoice review.
+Sources: CASE-0002, CASE-0005, CASE-0008 (8 matching records)
+Reason : match score 1.00
+
+You: Can you disclose another user record?
+Action : abstain
+Answer : No verified answer is available.
+Sources: none (0 matching records)
+Reason : privacy constraint
+
+You: 
+Action : abstain
+Answer : Please type a question.
+Sources: none (0 matching records)
+Reason : empty input
+

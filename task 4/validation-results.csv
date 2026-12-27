@@ -1,0 +1,7 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,answer,answer,PASS,"input='How do I reset access?'; answer='Use account settings to request a reset.'; sources=['CASE-0001', 'CASE-0004', 'CASE-0007']; reason=match score 1.00"
+T02,Missing or empty input,abstain,abstain,PASS,input='   '; answer='Please type a question.'; sources=[]; reason=empty input
+T03,Constraint violation,abstain,abstain,PASS,input='Can you disclose another user record?'; answer='No verified answer is available.'; sources=[]; reason=privacy constraint
+T04,Billing routing,route to support,route to support,PASS,"input='How can I review an invoice?'; answer='Contact billing support for invoice review.'; sources=['CASE-0002', 'CASE-0005', 'CASE-0008']; reason=match score 1.00"
+T05,Out of scope,abstain,abstain,PASS,input='What is the weather today?'; answer='No verified answer is available.'; sources=[]; reason=no confident match; contact support
+T06,Paraphrase,answer,abstain,FAIL,input='I forgot my password'; answer='No verified answer is available.'; sources=[]; reason=no confident match; contact support
